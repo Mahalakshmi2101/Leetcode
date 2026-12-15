@@ -9,11 +9,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/Mahalakshmi2101/Leetcode/tree/master/0013-roman-to-integer) |
 | [0066-plus-one](https://github.com/Mahalakshmi2101/Leetcode/tree/master/0066-plus-one) |
 | [0326-power-of-three](https://github.com/Mahalakshmi2101/Leetcode/tree/master/0326-power-of-three) |
+| [0342-power-of-four](https://github.com/Mahalakshmi2101/Leetcode/tree/master/0342-power-of-four) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Mahalakshmi2101/Leetcode/tree/master/1295-find-numbers-with-even-number-of-digits) |
 ## Recursion
 |  |
 | ------- |
 | [0326-power-of-three](https://github.com/Mahalakshmi2101/Leetcode/tree/master/0326-power-of-three) |
+| [0342-power-of-four](https://github.com/Mahalakshmi2101/Leetcode/tree/master/0342-power-of-four) |
 ## Two Pointers
 |  |
 | ------- |
@@ -55,4 +57,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/Mahalakshmi2101/Leetcode/tree/master/0013-roman-to-integer) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0342-power-of-four](https://github.com/Mahalakshmi2101/Leetcode/tree/master/0342-power-of-four) |
 <!---LeetCode Topics End-->
