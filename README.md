@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/Mahalakshmi2101/Leetcode/tree/master/0066-plus-one) |
 | [0326-power-of-three](https://github.com/Mahalakshmi2101/Leetcode/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/Mahalakshmi2101/Leetcode/tree/master/0342-power-of-four) |
+| [0628-maximum-product-of-three-numbers](https://github.com/Mahalakshmi2101/Leetcode/tree/master/0628-maximum-product-of-three-numbers) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Mahalakshmi2101/Leetcode/tree/master/1295-find-numbers-with-even-number-of-digits) |
 ## Recursion
 |  |
@@ -39,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0027-remove-element](https://github.com/Mahalakshmi2101/Leetcode/tree/master/0027-remove-element) |
 | [0066-plus-one](https://github.com/Mahalakshmi2101/Leetcode/tree/master/0066-plus-one) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/Mahalakshmi2101/Leetcode/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
+| [0628-maximum-product-of-three-numbers](https://github.com/Mahalakshmi2101/Leetcode/tree/master/0628-maximum-product-of-three-numbers) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Mahalakshmi2101/Leetcode/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1572-matrix-diagonal-sum](https://github.com/Mahalakshmi2101/Leetcode/tree/master/1572-matrix-diagonal-sum) |
 ## Greedy
@@ -61,4 +63,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0342-power-of-four](https://github.com/Mahalakshmi2101/Leetcode/tree/master/0342-power-of-four) |
+## Sorting
+|  |
+| ------- |
+| [0628-maximum-product-of-three-numbers](https://github.com/Mahalakshmi2101/Leetcode/tree/master/0628-maximum-product-of-three-numbers) |
 <!---LeetCode Topics End-->
