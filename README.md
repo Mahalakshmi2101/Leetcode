@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/Mahalakshmi2101/Leetcode/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0344-reverse-string](https://github.com/Mahalakshmi2101/Leetcode/tree/master/0344-reverse-string) |
 | [0392-is-subsequence](https://github.com/Mahalakshmi2101/Leetcode/tree/master/0392-is-subsequence) |
+| [0922-sort-array-by-parity-ii](https://github.com/Mahalakshmi2101/Leetcode/tree/master/0922-sort-array-by-parity-ii) |
 | [1768-merge-strings-alternately](https://github.com/Mahalakshmi2101/Leetcode/tree/master/1768-merge-strings-alternately) |
 ## String
 |  |
@@ -43,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0075-sort-colors](https://github.com/Mahalakshmi2101/Leetcode/tree/master/0075-sort-colors) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/Mahalakshmi2101/Leetcode/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Mahalakshmi2101/Leetcode/tree/master/0628-maximum-product-of-three-numbers) |
+| [0922-sort-array-by-parity-ii](https://github.com/Mahalakshmi2101/Leetcode/tree/master/0922-sort-array-by-parity-ii) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Mahalakshmi2101/Leetcode/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1572-matrix-diagonal-sum](https://github.com/Mahalakshmi2101/Leetcode/tree/master/1572-matrix-diagonal-sum) |
 ## Greedy
@@ -70,6 +72,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0075-sort-colors](https://github.com/Mahalakshmi2101/Leetcode/tree/master/0075-sort-colors) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Mahalakshmi2101/Leetcode/tree/master/0628-maximum-product-of-three-numbers) |
+| [0922-sort-array-by-parity-ii](https://github.com/Mahalakshmi2101/Leetcode/tree/master/0922-sort-array-by-parity-ii) |
 ## Quicksort
 |  |
 | ------- |
